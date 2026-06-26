@@ -13,7 +13,7 @@ spec:
     spec:
       containers:
         - name: consumer
-          image: image-registry.openshift-image-registry.svc:5000/desafio-tam/consumer:140957d079b5b7fdb202d01e03c03ef28af6e036
+          image: image-registry.openshift-image-registry.svc:5000/desafio-tam/consumer:d94310c171d08fda7ea4878da802774470b26185
           imagePullPolicy: Always
           ports:
             - { name: http, containerPort: 8080 }
